@@ -1,0 +1,37 @@
+{
+  "seeds": [
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "models": [
+    "convnextv2_tiny",
+    "efficientnetv2_s",
+    "swinv2_tiny",
+    "maxvit_tiny"
+  ],
+  "configs_used": [
+    "uncalibrated",
+    "temperature",
+    "platt",
+    "beta",
+    "isotonic",
+    "histogram",
+    "bbq"
+  ],
+  "metrics": [
+    "accuracy",
+    "auc",
+    "precision",
+    "recall",
+    "f1",
+    "pr_auc",
+    "ece",
+    "log_loss",
+    "brier",
+    "ece_equal_width"
+  ],
+  "notes": "Aggregated from per-seed metrics CSVs only; no recomputation from arrays."
+}

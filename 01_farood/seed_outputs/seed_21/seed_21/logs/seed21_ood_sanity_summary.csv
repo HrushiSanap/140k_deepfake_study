@@ -1,0 +1,5 @@
+seed,model,ood_acc,ood_auc,ood_mean_confidence
+21,convnextv2_tiny,0.50025,0.550399,0.991771
+21,efficientnetv2_s,0.4977,0.587512,0.987207
+21,swinv2_tiny,0.50045,0.580877,0.99602
+21,maxvit_tiny,0.4976,0.551852,0.97817

@@ -1,0 +1,153 @@
+
+================================================================================
+TABLE A — Uncalibrated base models (mean ± sd)
+================================================================================
+test_set            model        accuracy             auc       precision          recall              f1          pr_auc             ece        log_loss           brier ece_equal_width
+      ID ConvNeXt V2-Tiny 0.9993 ± 0.0003 1.0000 ± 0.0000 0.9992 ± 0.0005 0.9995 ± 0.0004 0.9993 ± 0.0003 1.0000 ± 0.0000 0.0003 ± 0.0004 0.0020 ± 0.0011 0.0005 ± 0.0003 0.0004 ± 0.0004
+      ID EfficientNetV2-S 0.9988 ± 0.0014 1.0000 ± 0.0000 0.9988 ± 0.0015 0.9988 ± 0.0013 0.9988 ± 0.0014 1.0000 ± 0.0001 0.0006 ± 0.0006 0.0044 ± 0.0047 0.0010 ± 0.0011 0.0006 ± 0.0006
+      ID     Swin V2-Tiny 0.9989 ± 0.0007 1.0000 ± 0.0000 0.9988 ± 0.0018 0.9989 ± 0.0011 0.9989 ± 0.0007 1.0000 ± 0.0000 0.0003 ± 0.0003 0.0032 ± 0.0022 0.0008 ± 0.0006 0.0005 ± 0.0003
+      ID      MaxViT-Tiny 0.9995 ± 0.0002 1.0000 ± 0.0000 0.9993 ± 0.0004 0.9998 ± 0.0002 0.9995 ± 0.0002 1.0000 ± 0.0000 0.0001 ± 0.0001 0.0015 ± 0.0007 0.0004 ± 0.0002 0.0002 ± 0.0001
+     OOD ConvNeXt V2-Tiny 0.5005 ± 0.0009 0.5329 ± 0.0254 0.5170 ± 0.0531 0.0138 ± 0.0132 0.0264 ± 0.0244 0.5131 ± 0.0207 0.4891 ± 0.0109 4.7802 ± 0.8485 0.4919 ± 0.0082 0.4892 ± 0.0110
+     OOD EfficientNetV2-S 0.4954 ± 0.0025 0.6052 ± 0.0208 0.4271 ± 0.0484 0.0313 ± 0.0157 0.0577 ± 0.0272 0.5502 ± 0.0124 0.4958 ± 0.0049 6.9335 ± 0.4972 0.4980 ± 0.0045 0.4960 ± 0.0051
+     OOD     Swin V2-Tiny 0.5004 ± 0.0007 0.5548 ± 0.0191 0.5263 ± 0.0426 0.0083 ± 0.0033 0.0163 ± 0.0063 0.5256 ± 0.0142 0.4943 ± 0.0018 6.1592 ± 0.7814 0.4959 ± 0.0015 0.4943 ± 0.0018
+     OOD      MaxViT-Tiny 0.4983 ± 0.0016 0.5789 ± 0.0228 0.4172 ± 0.0683 0.0073 ± 0.0054 0.0142 ± 0.0104 0.5314 ± 0.0159 0.4924 ± 0.0068 4.2206 ± 0.7089 0.4949 ± 0.0055 0.4925 ± 0.0068
+
+================================================================================
+TABLE B — ID ECE before/after each calibrator
+================================================================================
+           model uncalibrated_ece temperature_ece       platt_ece        beta_ece    isotonic_ece   histogram_ece         bbq_ece
+ConvNeXt V2-Tiny  0.0003 ± 0.0004 0.0001 ± 0.0001 0.0002 ± 0.0001 0.0001 ± 0.0001 0.0002 ± 0.0002 0.0004 ± 0.0001 0.0003 ± 0.0001
+EfficientNetV2-S  0.0006 ± 0.0006 0.0002 ± 0.0001 0.0003 ± 0.0002 0.0003 ± 0.0003 0.0004 ± 0.0003 0.0005 ± 0.0003 0.0005 ± 0.0004
+    Swin V2-Tiny  0.0003 ± 0.0003 0.0003 ± 0.0003 0.0002 ± 0.0002 0.0002 ± 0.0002 0.0002 ± 0.0002 0.0005 ± 0.0002 0.0003 ± 0.0002
+     MaxViT-Tiny  0.0001 ± 0.0001 0.0001 ± 0.0001 0.0001 ± 0.0001 0.0001 ± 0.0001 0.0002 ± 0.0001 0.0003 ± 0.0001 0.0002 ± 0.0001
+
+================================================================================
+TABLE B — ID LOG_LOSS before/after each calibrator
+================================================================================
+           model uncalibrated_log_loss temperature_log_loss  platt_log_loss   beta_log_loss isotonic_log_loss histogram_log_loss    bbq_log_loss
+ConvNeXt V2-Tiny       0.0020 ± 0.0011      0.0019 ± 0.0009 0.0018 ± 0.0010 0.0018 ± 0.0010   0.0030 ± 0.0005    0.0057 ± 0.0020 0.0036 ± 0.0007
+EfficientNetV2-S       0.0044 ± 0.0047      0.0038 ± 0.0040 0.0038 ± 0.0040 0.0039 ± 0.0041   0.0055 ± 0.0038    0.0088 ± 0.0061 0.0066 ± 0.0055
+    Swin V2-Tiny       0.0032 ± 0.0022      0.0031 ± 0.0022 0.0021 ± 0.0009 0.0021 ± 0.0008   0.0032 ± 0.0011    0.0072 ± 0.0026 0.0046 ± 0.0025
+     MaxViT-Tiny       0.0015 ± 0.0007      0.0015 ± 0.0007 0.0015 ± 0.0005 0.0015 ± 0.0005   0.0025 ± 0.0009    0.0049 ± 0.0015 0.0036 ± 0.0011
+
+================================================================================
+TABLE C — Far-OOD ECE before/after each calibrator
+================================================================================
+           model uncalibrated_ece temperature_ece       platt_ece        beta_ece    isotonic_ece   histogram_ece         bbq_ece
+ConvNeXt V2-Tiny  0.4891 ± 0.0109 0.4921 ± 0.0073 0.4933 ± 0.0070 0.4934 ± 0.0062 0.4944 ± 0.0055 0.4955 ± 0.0047 0.4956 ± 0.0042
+EfficientNetV2-S  0.4958 ± 0.0049 0.4915 ± 0.0062 0.4919 ± 0.0074 0.4930 ± 0.0076 0.4936 ± 0.0076 0.4970 ± 0.0062 0.4992 ± 0.0078
+    Swin V2-Tiny  0.4943 ± 0.0018 0.4944 ± 0.0021 0.4947 ± 0.0017 0.4951 ± 0.0013 0.4961 ± 0.0005 0.4971 ± 0.0009 0.4978 ± 0.0014
+     MaxViT-Tiny  0.4924 ± 0.0068 0.4944 ± 0.0046 0.4969 ± 0.0026 0.4972 ± 0.0026 0.4975 ± 0.0034 0.4985 ± 0.0029 0.4981 ± 0.0037
+
+================================================================================
+TABLE C — Far-OOD LOG_LOSS before/after each calibrator
+================================================================================
+           model uncalibrated_log_loss temperature_log_loss  platt_log_loss   beta_log_loss isotonic_log_loss histogram_log_loss    bbq_log_loss
+ConvNeXt V2-Tiny       4.7802 ± 0.8485      5.8774 ± 1.1912 6.2740 ± 0.9802 6.5232 ± 0.8210   7.7249 ± 0.3618    7.3238 ± 1.5091 6.5330 ± 1.9989
+EfficientNetV2-S       6.9335 ± 0.4972      6.2861 ± 0.7874 6.3109 ± 0.8571 5.0416 ± 1.0395   7.1828 ± 0.8464    5.6687 ± 2.0745 4.0655 ± 0.4704
+    Swin V2-Tiny       6.1592 ± 0.7814      6.1581 ± 0.7951 6.2697 ± 0.8567 6.6207 ± 0.7742   7.7874 ± 0.0827    5.1057 ± 1.6160 4.9863 ± 1.6581
+     MaxViT-Tiny       4.2206 ± 0.7089      4.7779 ± 0.5829 5.7315 ± 1.2118 6.2852 ± 1.3618   7.8797 ± 0.0899    8.0094 ± 0.0574 6.7397 ± 1.6465
+
+================================================================================
+TABLE D — ECE reduction ratio, ID against Far-OOD
+================================================================================
+           model  calibrator  id_ece_uncal  id_ece_cal  id_reduction  ood_ece_uncal  ood_ece_cal  ood_reduction
+ConvNeXt V2-Tiny temperature        0.0003      0.0001        0.5089         0.4891       0.4921        -0.0062
+ConvNeXt V2-Tiny       platt        0.0003      0.0002        0.4393         0.4891       0.4933        -0.0087
+ConvNeXt V2-Tiny        beta        0.0003      0.0001        0.5856         0.4891       0.4934        -0.0088
+ConvNeXt V2-Tiny    isotonic        0.0003      0.0002        0.2178         0.4891       0.4944        -0.0109
+ConvNeXt V2-Tiny   histogram        0.0003      0.0004       -0.4007         0.4891       0.4955        -0.0131
+ConvNeXt V2-Tiny         bbq        0.0003      0.0003       -0.0172         0.4891       0.4956        -0.0133
+EfficientNetV2-S temperature        0.0006      0.0002        0.5912         0.4958       0.4915         0.0086
+EfficientNetV2-S       platt        0.0006      0.0003        0.5012         0.4958       0.4919         0.0077
+EfficientNetV2-S        beta        0.0006      0.0003        0.4078         0.4958       0.4930         0.0057
+EfficientNetV2-S    isotonic        0.0006      0.0004        0.2820         0.4958       0.4936         0.0045
+EfficientNetV2-S   histogram        0.0006      0.0005        0.0291         0.4958       0.4970        -0.0025
+EfficientNetV2-S         bbq        0.0006      0.0005        0.1070         0.4958       0.4992        -0.0068
+    Swin V2-Tiny temperature        0.0003      0.0003        0.1175         0.4943       0.4944        -0.0002
+    Swin V2-Tiny       platt        0.0003      0.0002        0.3744         0.4943       0.4947        -0.0007
+    Swin V2-Tiny        beta        0.0003      0.0002        0.3932         0.4943       0.4951        -0.0015
+    Swin V2-Tiny    isotonic        0.0003      0.0002        0.3689         0.4943       0.4961        -0.0035
+    Swin V2-Tiny   histogram        0.0003      0.0005       -0.9360         0.4943       0.4971        -0.0056
+    Swin V2-Tiny         bbq        0.0003      0.0003       -0.1913         0.4943       0.4978        -0.0070
+     MaxViT-Tiny temperature        0.0001      0.0001        0.2387         0.4924       0.4944        -0.0041
+     MaxViT-Tiny       platt        0.0001      0.0001        0.3882         0.4924       0.4969        -0.0092
+     MaxViT-Tiny        beta        0.0001      0.0001        0.2594         0.4924       0.4972        -0.0097
+     MaxViT-Tiny    isotonic        0.0001      0.0002       -0.3172         0.4924       0.4975        -0.0103
+     MaxViT-Tiny   histogram        0.0001      0.0003       -1.2684         0.4924       0.4985        -0.0125
+     MaxViT-Tiny         bbq        0.0001      0.0002       -0.4232         0.4924       0.4981        -0.0116
+
+================================================================================
+SIGNAL vs NOISE on ECE change
+================================================================================
+           model test_set  calibrator  mean_change_ece  baseline_seed_spread        verdict
+ConvNeXt V2-Tiny       ID temperature         -0.00014               0.00044   within noise
+ConvNeXt V2-Tiny       ID       platt         -0.00012               0.00044   within noise
+ConvNeXt V2-Tiny       ID        beta         -0.00016               0.00044   within noise
+ConvNeXt V2-Tiny       ID    isotonic         -0.00006               0.00044   within noise
+ConvNeXt V2-Tiny       ID   histogram          0.00011               0.00044   within noise
+ConvNeXt V2-Tiny       ID         bbq          0.00000               0.00044   within noise
+ConvNeXt V2-Tiny      OOD temperature          0.00301               0.01095   within noise
+ConvNeXt V2-Tiny      OOD       platt          0.00425               0.01095   within noise
+ConvNeXt V2-Tiny      OOD        beta          0.00428               0.01095   within noise
+ConvNeXt V2-Tiny      OOD    isotonic          0.00534               0.01095   within noise
+ConvNeXt V2-Tiny      OOD   histogram          0.00643               0.01095   within noise
+ConvNeXt V2-Tiny      OOD         bbq          0.00652               0.01095   within noise
+EfficientNetV2-S       ID temperature         -0.00033               0.00065   within noise
+EfficientNetV2-S       ID       platt         -0.00028               0.00065   within noise
+EfficientNetV2-S       ID        beta         -0.00023               0.00065   within noise
+EfficientNetV2-S       ID    isotonic         -0.00016               0.00065   within noise
+EfficientNetV2-S       ID   histogram         -0.00002               0.00065   within noise
+EfficientNetV2-S       ID         bbq         -0.00006               0.00065   within noise
+EfficientNetV2-S      OOD temperature         -0.00425               0.00485   within noise
+EfficientNetV2-S      OOD       platt         -0.00384               0.00485   within noise
+EfficientNetV2-S      OOD        beta         -0.00281               0.00485   within noise
+EfficientNetV2-S      OOD    isotonic         -0.00221               0.00485   within noise
+EfficientNetV2-S      OOD   histogram          0.00122               0.00485   within noise
+EfficientNetV2-S      OOD         bbq          0.00337               0.00485   within noise
+    Swin V2-Tiny       ID temperature         -0.00003               0.00033   within noise
+    Swin V2-Tiny       ID       platt         -0.00011               0.00033   within noise
+    Swin V2-Tiny       ID        beta         -0.00011               0.00033   within noise
+    Swin V2-Tiny       ID    isotonic         -0.00010               0.00033   within noise
+    Swin V2-Tiny       ID   histogram          0.00027               0.00033   within noise
+    Swin V2-Tiny       ID         bbq          0.00005               0.00033   within noise
+    Swin V2-Tiny      OOD temperature          0.00009               0.00184   within noise
+    Swin V2-Tiny      OOD       platt          0.00035               0.00184   within noise
+    Swin V2-Tiny      OOD        beta          0.00075               0.00184   within noise
+    Swin V2-Tiny      OOD    isotonic          0.00174               0.00184   within noise
+    Swin V2-Tiny      OOD   histogram          0.00276               0.00184 exceeds spread
+    Swin V2-Tiny      OOD         bbq          0.00347               0.00184 exceeds spread
+     MaxViT-Tiny       ID temperature         -0.00003               0.00012   within noise
+     MaxViT-Tiny       ID       platt         -0.00005               0.00012   within noise
+     MaxViT-Tiny       ID        beta         -0.00004               0.00012   within noise
+     MaxViT-Tiny       ID    isotonic          0.00004               0.00012   within noise
+     MaxViT-Tiny       ID   histogram          0.00018               0.00012 exceeds spread
+     MaxViT-Tiny       ID         bbq          0.00006               0.00012   within noise
+     MaxViT-Tiny      OOD temperature          0.00203               0.00678   within noise
+     MaxViT-Tiny      OOD       platt          0.00453               0.00678   within noise
+     MaxViT-Tiny      OOD        beta          0.00479               0.00678   within noise
+     MaxViT-Tiny      OOD    isotonic          0.00509               0.00678   within noise
+     MaxViT-Tiny      OOD   histogram          0.00614               0.00678   within noise
+     MaxViT-Tiny      OOD         bbq          0.00570               0.00678   within noise
+
+================================================================================
+AUC-invariance summary (monotonic calibrators)
+================================================================================
+     config  max_abs_delta  mean_abs_delta
+       beta       0.108280        0.013280
+   isotonic       0.135259        0.033793
+      platt       0.000076        0.000005
+temperature       0.000076        0.000005
+
+================================================================================
+HEADLINE — uncalibrated, both test sets
+================================================================================
+test_set            model        accuracy             auc             ece        log_loss
+      ID ConvNeXt V2-Tiny 0.9993 ± 0.0003 1.0000 ± 0.0000 0.0003 ± 0.0004 0.0020 ± 0.0011
+      ID EfficientNetV2-S 0.9988 ± 0.0014 1.0000 ± 0.0000 0.0006 ± 0.0006 0.0044 ± 0.0047
+      ID     Swin V2-Tiny 0.9989 ± 0.0007 1.0000 ± 0.0000 0.0003 ± 0.0003 0.0032 ± 0.0022
+      ID      MaxViT-Tiny 0.9995 ± 0.0002 1.0000 ± 0.0000 0.0001 ± 0.0001 0.0015 ± 0.0007
+     OOD ConvNeXt V2-Tiny 0.5005 ± 0.0009 0.5329 ± 0.0254 0.4891 ± 0.0109 4.7802 ± 0.8485
+     OOD EfficientNetV2-S 0.4954 ± 0.0025 0.6052 ± 0.0208 0.4958 ± 0.0049 6.9335 ± 0.4972
+     OOD     Swin V2-Tiny 0.5004 ± 0.0007 0.5548 ± 0.0191 0.4943 ± 0.0018 6.1592 ± 0.7814
+     OOD      MaxViT-Tiny 0.4983 ± 0.0016 0.5789 ± 0.0228 0.4924 ± 0.0068 4.2206 ± 0.7089
