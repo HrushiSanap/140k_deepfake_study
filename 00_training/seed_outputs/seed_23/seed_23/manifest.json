@@ -1,0 +1,35 @@
+{
+  "seed": 23,
+  "img_size": 224,
+  "augmentation": "none",
+  "positive_class": "fake",
+  "fake_index": 1,
+  "prob_columns": [
+    "P_real(index0)",
+    "P_fake(index1)"
+  ],
+  "models": [
+    "convnextv2_tiny",
+    "efficientnetv2_s",
+    "swinv2_tiny",
+    "maxvit_tiny"
+  ],
+  "n_val": 20000,
+  "n_test": 20000,
+  "array_shapes": {
+    "logits": "[N,2]",
+    "probs": "[N,2]",
+    "labels": "[N]"
+  },
+  "files_per_model": [
+    "{model}_val_logits.npy",
+    "{model}_val_probs.npy",
+    "{model}_test_logits.npy",
+    "{model}_test_probs.npy"
+  ],
+  "label_files": [
+    "labels/val_labels.npy",
+    "labels/test_labels.npy"
+  ],
+  "determinism": "use_deterministic_algorithms(True, warn_only=True); AMP not bit-exact"
+}

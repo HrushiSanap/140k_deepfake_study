@@ -1,0 +1,5 @@
+seed,model,best_epoch,best_val_loss,test_acc,test_auc
+23,convnextv2_tiny,3,0.001879,0.99905,0.999996
+23,efficientnetv2_s,11,0.001221,0.9994,0.999946
+23,swinv2_tiny,2,0.004546,0.9978,0.999994
+23,maxvit_tiny,3,0.001706,0.99935,0.999998

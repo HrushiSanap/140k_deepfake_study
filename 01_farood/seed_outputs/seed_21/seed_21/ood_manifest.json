@@ -1,0 +1,31 @@
+{
+  "seed": 21,
+  "ood_sampling_seed": 2026,
+  "ood_source_dataset": "DeepFakeFace (OpenRL/DeepFakeFace)",
+  "ood_real_source": "wiki (IMDB-WIKI subset)",
+  "ood_fake_sources": [
+    "text2img (Stable Diffusion v1.5)",
+    "inpainting (Stable Diffusion Inpainting)"
+  ],
+  "composition": {
+    "real": 10000,
+    "text2img": 5000,
+    "inpainting": 5000,
+    "total": 20000
+  },
+  "sample_sha256": "a709e430e5b877b9c786cf8aa19c0952d6899de5bccefa5718997f1dd3088883",
+  "img_size": 224,
+  "augmentation": "none",
+  "positive_class": "fake",
+  "fake_index": 1,
+  "prob_columns": [
+    "P_real(index0)",
+    "P_fake(index1)"
+  ],
+  "files_per_model": [
+    "{model}_ood_logits.npy",
+    "{model}_ood_probs.npy"
+  ],
+  "label_file": "labels/ood_labels.npy",
+  "inference_precision": "fp32 (no autocast)"
+}

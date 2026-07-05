@@ -1,0 +1,592 @@
+
+######################################################################
+ConvNeXt V2-Tiny  |  ID test  |  seed 21
+######################################################################
+
+[uncalibrated]  accuracy=0.9995
+--- ConvNeXt V2-Tiny [uncalibrated] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9991          9
+True_fake          1       9999
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9991 (9991/10000)
+  Class 1 (fake): 0.9999 (9999/10000)
+
+[temperature]  accuracy=0.9995
+--- ConvNeXt V2-Tiny [temperature] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9991          9
+True_fake          1       9999
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9991 (9991/10000)
+  Class 1 (fake): 0.9999 (9999/10000)
+
+[platt]  accuracy=0.9997
+--- ConvNeXt V2-Tiny [platt] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9996          4
+True_fake          3       9997
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9996 (9996/10000)
+  Class 1 (fake): 0.9997 (9997/10000)
+
+[beta]  accuracy=0.9997
+--- ConvNeXt V2-Tiny [beta] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9996          4
+True_fake          3       9997
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9996 (9996/10000)
+  Class 1 (fake): 0.9997 (9997/10000)
+
+[isotonic]  accuracy=0.9997
+--- ConvNeXt V2-Tiny [isotonic] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9998          2
+True_fake          5       9995
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9998 (9998/10000)
+  Class 1 (fake): 0.9995 (9995/10000)
+
+[histogram]  accuracy=0.9995
+--- ConvNeXt V2-Tiny [histogram] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9996          4
+True_fake          6       9994
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9996 (9996/10000)
+  Class 1 (fake): 0.9994 (9994/10000)
+
+[bbq]  accuracy=0.9994
+--- ConvNeXt V2-Tiny [bbq] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9992          8
+True_fake          4       9996
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9992 (9992/10000)
+  Class 1 (fake): 0.9996 (9996/10000)
+
+######################################################################
+ConvNeXt V2-Tiny  |  OOD test  |  seed 21
+######################################################################
+
+[uncalibrated]  accuracy=0.5002
+--- ConvNeXt V2-Tiny [uncalibrated] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9852        148
+True_fake       9847        153
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9852 (9852/10000)
+  Class 1 (fake): 0.0153 (153/10000)
+
+[temperature]  accuracy=0.5002
+--- ConvNeXt V2-Tiny [temperature] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9852        148
+True_fake       9847        153
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9852 (9852/10000)
+  Class 1 (fake): 0.0153 (153/10000)
+
+[platt]  accuracy=0.5000
+--- ConvNeXt V2-Tiny [platt] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9912         88
+True_fake       9911         89
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9912 (9912/10000)
+  Class 1 (fake): 0.0089 (89/10000)
+
+[beta]  accuracy=0.5000
+--- ConvNeXt V2-Tiny [beta] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9914         86
+True_fake       9913         87
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9914 (9914/10000)
+  Class 1 (fake): 0.0087 (87/10000)
+
+[isotonic]  accuracy=0.4999
+--- ConvNeXt V2-Tiny [isotonic] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9936         64
+True_fake       9939         61
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9936 (9936/10000)
+  Class 1 (fake): 0.0061 (61/10000)
+
+[histogram]  accuracy=0.5006
+--- ConvNeXt V2-Tiny [histogram] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9907         93
+True_fake       9895        105
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9907 (9907/10000)
+  Class 1 (fake): 0.0105 (105/10000)
+
+[bbq]  accuracy=0.5000
+--- ConvNeXt V2-Tiny [bbq] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9893        107
+True_fake       9892        108
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9893 (9893/10000)
+  Class 1 (fake): 0.0108 (108/10000)
+
+######################################################################
+EfficientNetV2-S  |  ID test  |  seed 21
+######################################################################
+
+[uncalibrated]  accuracy=0.9963
+--- EfficientNetV2-S [uncalibrated] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9961         39
+True_fake         35       9965
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9961 (9961/10000)
+  Class 1 (fake): 0.9965 (9965/10000)
+
+[temperature]  accuracy=0.9963
+--- EfficientNetV2-S [temperature] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9961         39
+True_fake         35       9965
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9961 (9961/10000)
+  Class 1 (fake): 0.9965 (9965/10000)
+
+[platt]  accuracy=0.9963
+--- EfficientNetV2-S [platt] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9955         45
+True_fake         29       9971
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9955 (9955/10000)
+  Class 1 (fake): 0.9971 (9971/10000)
+
+[beta]  accuracy=0.9962
+--- EfficientNetV2-S [beta] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9955         45
+True_fake         30       9970
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9955 (9955/10000)
+  Class 1 (fake): 0.9970 (9970/10000)
+
+[isotonic]  accuracy=0.9961
+--- EfficientNetV2-S [isotonic] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9951         49
+True_fake         29       9971
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9951 (9951/10000)
+  Class 1 (fake): 0.9971 (9971/10000)
+
+[histogram]  accuracy=0.9961
+--- EfficientNetV2-S [histogram] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9951         49
+True_fake         29       9971
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9951 (9951/10000)
+  Class 1 (fake): 0.9971 (9971/10000)
+
+[bbq]  accuracy=0.9960
+--- EfficientNetV2-S [bbq] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9950         50
+True_fake         30       9970
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9950 (9950/10000)
+  Class 1 (fake): 0.9970 (9970/10000)
+
+######################################################################
+EfficientNetV2-S  |  OOD test  |  seed 21
+######################################################################
+
+[uncalibrated]  accuracy=0.4977
+--- EfficientNetV2-S [uncalibrated] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9672        328
+True_fake       9718        282
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9672 (9672/10000)
+  Class 1 (fake): 0.0282 (282/10000)
+
+[temperature]  accuracy=0.4977
+--- EfficientNetV2-S [temperature] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9672        328
+True_fake       9718        282
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9672 (9672/10000)
+  Class 1 (fake): 0.0282 (282/10000)
+
+[platt]  accuracy=0.4979
+--- EfficientNetV2-S [platt] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9629        371
+True_fake       9672        328
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9629 (9629/10000)
+  Class 1 (fake): 0.0328 (328/10000)
+
+[beta]  accuracy=0.4979
+--- EfficientNetV2-S [beta] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9641        359
+True_fake       9684        316
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9641 (9641/10000)
+  Class 1 (fake): 0.0316 (316/10000)
+
+[isotonic]  accuracy=0.4981
+--- EfficientNetV2-S [isotonic] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9621        379
+True_fake       9659        341
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9621 (9621/10000)
+  Class 1 (fake): 0.0341 (341/10000)
+
+[histogram]  accuracy=0.4976
+--- EfficientNetV2-S [histogram] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9591        409
+True_fake       9639        361
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9591 (9591/10000)
+  Class 1 (fake): 0.0361 (361/10000)
+
+[bbq]  accuracy=0.4982
+--- EfficientNetV2-S [bbq] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9609        391
+True_fake       9645        355
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9609 (9609/10000)
+  Class 1 (fake): 0.0355 (355/10000)
+
+######################################################################
+Swin V2-Tiny  |  ID test  |  seed 21
+######################################################################
+
+[uncalibrated]  accuracy=0.9994
+--- Swin V2-Tiny [uncalibrated] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9996          4
+True_fake          7       9993
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9996 (9996/10000)
+  Class 1 (fake): 0.9993 (9993/10000)
+
+[temperature]  accuracy=0.9994
+--- Swin V2-Tiny [temperature] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9996          4
+True_fake          7       9993
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9996 (9996/10000)
+  Class 1 (fake): 0.9993 (9993/10000)
+
+[platt]  accuracy=0.9996
+--- Swin V2-Tiny [platt] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9996          4
+True_fake          4       9996
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9996 (9996/10000)
+  Class 1 (fake): 0.9996 (9996/10000)
+
+[beta]  accuracy=0.9995
+--- Swin V2-Tiny [beta] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9994          6
+True_fake          4       9996
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9994 (9994/10000)
+  Class 1 (fake): 0.9996 (9996/10000)
+
+[isotonic]  accuracy=0.9994
+--- Swin V2-Tiny [isotonic] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9993          7
+True_fake          4       9996
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9993 (9993/10000)
+  Class 1 (fake): 0.9996 (9996/10000)
+
+[histogram]  accuracy=0.9994
+--- Swin V2-Tiny [histogram] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9994          6
+True_fake          5       9995
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9994 (9994/10000)
+  Class 1 (fake): 0.9995 (9995/10000)
+
+[bbq]  accuracy=0.9994
+--- Swin V2-Tiny [bbq] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9993          7
+True_fake          4       9996
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9993 (9993/10000)
+  Class 1 (fake): 0.9996 (9996/10000)
+
+######################################################################
+Swin V2-Tiny  |  OOD test  |  seed 21
+######################################################################
+
+[uncalibrated]  accuracy=0.5004
+--- Swin V2-Tiny [uncalibrated] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9954         46
+True_fake       9945         55
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9954 (9954/10000)
+  Class 1 (fake): 0.0055 (55/10000)
+
+[temperature]  accuracy=0.5004
+--- Swin V2-Tiny [temperature] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9954         46
+True_fake       9945         55
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9954 (9954/10000)
+  Class 1 (fake): 0.0055 (55/10000)
+
+[platt]  accuracy=0.5005
+--- Swin V2-Tiny [platt] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9940         60
+True_fake       9930         70
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9940 (9940/10000)
+  Class 1 (fake): 0.0070 (70/10000)
+
+[beta]  accuracy=0.5004
+--- Swin V2-Tiny [beta] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9924         76
+True_fake       9915         85
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9924 (9924/10000)
+  Class 1 (fake): 0.0085 (85/10000)
+
+[isotonic]  accuracy=0.5006
+--- Swin V2-Tiny [isotonic] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9905         95
+True_fake       9894        106
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9905 (9905/10000)
+  Class 1 (fake): 0.0106 (106/10000)
+
+[histogram]  accuracy=0.5004
+--- Swin V2-Tiny [histogram] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9911         89
+True_fake       9902         98
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9911 (9911/10000)
+  Class 1 (fake): 0.0098 (98/10000)
+
+[bbq]  accuracy=0.5006
+--- Swin V2-Tiny [bbq] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9905         95
+True_fake       9894        106
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9905 (9905/10000)
+  Class 1 (fake): 0.0106 (106/10000)
+
+######################################################################
+MaxViT-Tiny  |  ID test  |  seed 21
+######################################################################
+
+[uncalibrated]  accuracy=0.9993
+--- MaxViT-Tiny [uncalibrated] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9989         11
+True_fake          2       9998
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9989 (9989/10000)
+  Class 1 (fake): 0.9998 (9998/10000)
+
+[temperature]  accuracy=0.9993
+--- MaxViT-Tiny [temperature] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9989         11
+True_fake          2       9998
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9989 (9989/10000)
+  Class 1 (fake): 0.9998 (9998/10000)
+
+[platt]  accuracy=0.9994
+--- MaxViT-Tiny [platt] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9992          8
+True_fake          4       9996
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9992 (9992/10000)
+  Class 1 (fake): 0.9996 (9996/10000)
+
+[beta]  accuracy=0.9994
+--- MaxViT-Tiny [beta] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9991          9
+True_fake          3       9997
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9991 (9991/10000)
+  Class 1 (fake): 0.9997 (9997/10000)
+
+[isotonic]  accuracy=0.9994
+--- MaxViT-Tiny [isotonic] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9993          7
+True_fake          5       9995
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9993 (9993/10000)
+  Class 1 (fake): 0.9995 (9995/10000)
+
+[histogram]  accuracy=0.9993
+--- MaxViT-Tiny [histogram] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9992          8
+True_fake          5       9995
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9992 (9992/10000)
+  Class 1 (fake): 0.9995 (9995/10000)
+
+[bbq]  accuracy=0.9994
+--- MaxViT-Tiny [bbq] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9992          8
+True_fake          4       9996
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9992 (9992/10000)
+  Class 1 (fake): 0.9996 (9996/10000)
+
+######################################################################
+MaxViT-Tiny  |  OOD test  |  seed 21
+######################################################################
+
+[uncalibrated]  accuracy=0.4976
+--- MaxViT-Tiny [uncalibrated] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9789        211
+True_fake       9837        163
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9789 (9789/10000)
+  Class 1 (fake): 0.0163 (163/10000)
+
+[temperature]  accuracy=0.4976
+--- MaxViT-Tiny [temperature] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9789        211
+True_fake       9837        163
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9789 (9789/10000)
+  Class 1 (fake): 0.0163 (163/10000)
+
+[platt]  accuracy=0.4990
+--- MaxViT-Tiny [platt] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9881        119
+True_fake       9901         99
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9881 (9881/10000)
+  Class 1 (fake): 0.0099 (99/10000)
+
+[beta]  accuracy=0.4985
+--- MaxViT-Tiny [beta] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9863        137
+True_fake       9892        108
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9863 (9863/10000)
+  Class 1 (fake): 0.0108 (108/10000)
+
+[isotonic]  accuracy=0.4990
+--- MaxViT-Tiny [isotonic] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9887        113
+True_fake       9906         94
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9887 (9887/10000)
+  Class 1 (fake): 0.0094 (94/10000)
+
+[histogram]  accuracy=0.4990
+--- MaxViT-Tiny [histogram] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9854        146
+True_fake       9875        125
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9854 (9854/10000)
+  Class 1 (fake): 0.0125 (125/10000)
+
+[bbq]  accuracy=0.4990
+--- MaxViT-Tiny [bbq] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9880        120
+True_fake       9901         99
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9880 (9880/10000)
+  Class 1 (fake): 0.0099 (99/10000)

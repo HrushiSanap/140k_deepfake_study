@@ -1,0 +1,39 @@
+{
+  "seed": 25,
+  "models": [
+    "convnextv2_tiny",
+    "efficientnetv2_s",
+    "swinv2_tiny",
+    "maxvit_tiny"
+  ],
+  "configs": [
+    "uncalibrated",
+    "temperature",
+    "platt",
+    "beta",
+    "isotonic",
+    "histogram",
+    "bbq"
+  ],
+  "test_sets": [
+    "id",
+    "ood"
+  ],
+  "n_bins_reliability": 10,
+  "hist_bins": 15,
+  "report_configs": [
+    "uncalibrated",
+    "temperature"
+  ],
+  "reliability_calibrator": "temperature",
+  "positive_class": "fake",
+  "fake_index": 1,
+  "bbq_available": true,
+  "temperatures": {
+    "convnextv2_tiny": 0.9191578918695756,
+    "efficientnetv2_s": 1.6128471731551173,
+    "swinv2_tiny": 1.1275776884375135,
+    "maxvit_tiny": 0.873008058110726
+  },
+  "notes": "Single-seed evaluation; calibrators fitted on ID validation only; threshold 0.5."
+}

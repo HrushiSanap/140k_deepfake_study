@@ -1,0 +1,22 @@
+=== Per-split, per-class counts ===
+train: total=100000  real= 50000  fake= 50000
+val  : total= 20000  real= 10000  fake= 10000
+test : total= 20000  real= 10000  fake= 10000
+
+=== Native integer label vs derived is_fake (train) ===
+native integer label column: 'label'
+is_fake           0      1
+native_label              
+0                 0  50000
+1             50000      0
+OK: native label (0=fake, 1=real) is the exact inverse of is_fake (1=fake).
+
+=== No shared file paths across splits ===
+train∩val =0
+train∩test=0
+val∩test  =0
+
+=== First-image existence check ===
+train: /kaggle/input/datasets/hrushisanap/140k-deepfake/real_vs_fake/real-vs-fake/train/real/31355.jpg  exists=True
+val  : /kaggle/input/datasets/hrushisanap/140k-deepfake/real_vs_fake/real-vs-fake/valid/real/20001.jpg  exists=True
+test : /kaggle/input/datasets/hrushisanap/140k-deepfake/real_vs_fake/real-vs-fake/test/real/18233.jpg  exists=True

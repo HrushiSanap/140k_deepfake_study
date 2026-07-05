@@ -1,0 +1,918 @@
+
+======================================================================
+EVALUATION: ConvNeXt V2-Tiny [ID | uncalibrated]
+======================================================================
+
+--- Comprehensive Metrics ---
+  accuracy: 0.9990
+  auc: 1.0000
+  precision: 0.9986
+  recall: 0.9995
+  f1: 0.9991
+  pr_auc: 1.0000
+  ece: 0.0002
+  log_loss: 0.0023
+  brier: 0.0006
+  ece_equal_width: 0.0004
+
+--- Classification Report ---
+              precision    recall  f1-score   support
+
+        real     0.9995    0.9986    0.9990     10000
+        fake     0.9986    0.9995    0.9991     10000
+
+    accuracy                         0.9990     20000
+   macro avg     0.9991    0.9990    0.9990     20000
+weighted avg     0.9991    0.9990    0.9990     20000
+
+
+--- ConvNeXt V2-Tiny [ID | uncalibrated] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9986         14
+True_fake          5       9995
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9986 (9986/10000)
+  Class 1 (fake): 0.9995 (9995/10000)
+
+--- ConvNeXt V2-Tiny [ID | uncalibrated] Entropy Distribution Analysis ---
+Correct: n=19981, mean=0.0027, median=0.0000, std=0.0265
+Wrong:   n=19, mean=0.5725, median=0.6539, std=0.1662
+
+Highest correct peak: entropy=0.0000, height=103.0793
+Highest wrong peak:   entropy=0.6430, height=2.9397
+
+--- ConvNeXt V2-Tiny [ID | uncalibrated] Reliability Diagram (Numerical) ---
+Bin   Confidence      Accuracy        Gap             n_samples 
+-----------------------------------------------------------------
+1     0.9890          0.9905          -0.0015         1999      
+2     0.9999          1.0000          -0.0001         1995      
+3     1.0000          1.0000          -0.0000         2001      
+4     1.0000          1.0000          -0.0000         1938      
+5     1.0000          1.0000          -0.0000         1960      
+6     1.0000          1.0000          -0.0000         1907      
+7     1.0000          1.0000          -0.0000         2031      
+8     1.0000          1.0000          -0.0000         1751      
+9     1.0000          1.0000          -0.0000         2413      
+10    1.0000          1.0000          -0.0000         2005      
+
+Expected Calibration Error (ECE): 0.0002
+
+======================================================================
+EVALUATION: ConvNeXt V2-Tiny [ID | temperature]
+======================================================================
+
+--- Comprehensive Metrics ---
+  accuracy: 0.9990
+  auc: 1.0000
+  precision: 0.9986
+  recall: 0.9995
+  f1: 0.9991
+  pr_auc: 1.0000
+  ece: 0.0003
+  log_loss: 0.0024
+  brier: 0.0007
+  ece_equal_width: 0.0003
+
+--- Classification Report ---
+              precision    recall  f1-score   support
+
+        real     0.9995    0.9986    0.9990     10000
+        fake     0.9986    0.9995    0.9991     10000
+
+    accuracy                         0.9990     20000
+   macro avg     0.9991    0.9990    0.9990     20000
+weighted avg     0.9991    0.9990    0.9990     20000
+
+
+--- ConvNeXt V2-Tiny [ID | temperature] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9986         14
+True_fake          5       9995
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9986 (9986/10000)
+  Class 1 (fake): 0.9995 (9995/10000)
+
+--- ConvNeXt V2-Tiny [ID | temperature] Entropy Distribution Analysis ---
+Correct: n=19981, mean=0.0010, median=0.0000, std=0.0197
+Wrong:   n=19, mean=0.4982, median=0.6024, std=0.2008
+
+Highest correct peak: entropy=0.0000, height=145.0159
+Highest wrong peak:   entropy=0.6295, height=1.9849
+
+--- ConvNeXt V2-Tiny [ID | temperature] Reliability Diagram (Numerical) ---
+Bin   Confidence      Accuracy        Gap             n_samples 
+-----------------------------------------------------------------
+1     0.9937          0.9905          0.0032          2000      
+2     1.0000          1.0000          -0.0000         2000      
+3     1.0000          1.0000          -0.0000         2000      
+4     1.0000          1.0000          -0.0000         2000      
+5     1.0000          1.0000          -0.0000         2000      
+6     1.0000          1.0000          -0.0000         2000      
+7     1.0000          1.0000          -0.0000         2000      
+8     1.0000          1.0000          -0.0000         2000      
+9     1.0000          1.0000          -0.0000         2000      
+10    1.0000          1.0000          -0.0000         2000      
+
+Expected Calibration Error (ECE): 0.0003
+
+======================================================================
+EVALUATION: ConvNeXt V2-Tiny [OOD | uncalibrated]
+======================================================================
+
+--- Comprehensive Metrics ---
+  accuracy: 0.5017
+  auc: 0.5657
+  precision: 0.6025
+  recall: 0.0097
+  f1: 0.0191
+  pr_auc: 0.5397
+  ece: 0.4916
+  log_loss: 4.8412
+  brier: 0.4933
+  ece_equal_width: 0.4916
+
+--- Classification Report ---
+              precision    recall  f1-score   support
+
+        real     0.5008    0.9936    0.6660     10000
+        fake     0.6025    0.0097    0.0191     10000
+
+    accuracy                         0.5017     20000
+   macro avg     0.5517    0.5017    0.3425     20000
+weighted avg     0.5517    0.5017    0.3425     20000
+
+
+--- ConvNeXt V2-Tiny [OOD | uncalibrated] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9936         64
+True_fake       9903         97
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9936 (9936/10000)
+  Class 1 (fake): 0.0097 (97/10000)
+
+--- ConvNeXt V2-Tiny [OOD | uncalibrated] Entropy Distribution Analysis ---
+Correct: n=10033, mean=0.0186, median=0.0002, std=0.0810
+Wrong:   n=9967, mean=0.0188, median=0.0004, std=0.0805
+
+Highest correct peak: entropy=0.0016, height=27.5953
+Highest wrong peak:   entropy=0.0016, height=27.4391
+
+--- ConvNeXt V2-Tiny [OOD | uncalibrated] Reliability Diagram (Numerical) ---
+Bin   Confidence      Accuracy        Gap             n_samples 
+-----------------------------------------------------------------
+1     0.9345          0.4825          0.4520          2000      
+2     0.9988          0.4460          0.5528          2000      
+3     0.9997          0.4475          0.5522          2000      
+4     0.9999          0.4590          0.5409          1998      
+5     1.0000          0.4460          0.5540          1991      
+6     1.0000          0.4718          0.5282          2001      
+7     1.0000          0.5155          0.4845          1973      
+8     1.0000          0.5165          0.4835          2002      
+9     1.0000          0.5442          0.4558          1891      
+10    1.0000          0.6772          0.3228          2144      
+
+Expected Calibration Error (ECE): 0.4916
+
+======================================================================
+EVALUATION: ConvNeXt V2-Tiny [OOD | temperature]
+======================================================================
+
+--- Comprehensive Metrics ---
+  accuracy: 0.5017
+  auc: 0.5657
+  precision: 0.6025
+  recall: 0.0097
+  f1: 0.0191
+  pr_auc: 0.5397
+  ece: 0.4946
+  log_loss: 6.9414
+  brier: 0.4956
+  ece_equal_width: 0.4946
+
+--- Classification Report ---
+              precision    recall  f1-score   support
+
+        real     0.5008    0.9936    0.6660     10000
+        fake     0.6025    0.0097    0.0191     10000
+
+    accuracy                         0.5017     20000
+   macro avg     0.5517    0.5017    0.3425     20000
+weighted avg     0.5517    0.5017    0.3425     20000
+
+
+--- ConvNeXt V2-Tiny [OOD | temperature] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9936         64
+True_fake       9903         97
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9936 (9936/10000)
+  Class 1 (fake): 0.0097 (97/10000)
+
+--- ConvNeXt V2-Tiny [OOD | temperature] Entropy Distribution Analysis ---
+Correct: n=10033, mean=0.0096, median=0.0000, std=0.0626
+Wrong:   n=9967, mean=0.0095, median=0.0000, std=0.0626
+
+Highest correct peak: entropy=0.0000, height=38.1799
+Highest wrong peak:   entropy=0.0000, height=38.1436
+
+--- ConvNeXt V2-Tiny [OOD | temperature] Reliability Diagram (Numerical) ---
+Bin   Confidence      Accuracy        Gap             n_samples 
+-----------------------------------------------------------------
+1     0.9625          0.4825          0.4800          2000      
+2     1.0000          0.4460          0.5540          2000      
+3     1.0000          0.4475          0.5525          2000      
+4     1.0000          0.4590          0.5410          2000      
+5     1.0000          0.4455          0.5545          2000      
+6     1.0000          0.4720          0.5280          2000      
+7     1.0000          0.5130          0.4870          2000      
+8     1.0000          0.5185          0.4815          2000      
+9     1.0000          0.5535          0.4465          2000      
+10    1.0000          0.6790          0.3210          2000      
+
+Expected Calibration Error (ECE): 0.4946
+
+======================================================================
+EVALUATION: EfficientNetV2-S [ID | uncalibrated]
+======================================================================
+
+--- Comprehensive Metrics ---
+  accuracy: 0.9994
+  auc: 0.9999
+  precision: 0.9993
+  recall: 0.9995
+  f1: 0.9994
+  pr_auc: 0.9999
+  ece: 0.0003
+  log_loss: 0.0031
+  brier: 0.0005
+  ece_equal_width: 0.0005
+
+--- Classification Report ---
+              precision    recall  f1-score   support
+
+        real     0.9995    0.9993    0.9994     10000
+        fake     0.9993    0.9995    0.9994     10000
+
+    accuracy                         0.9994     20000
+   macro avg     0.9994    0.9994    0.9994     20000
+weighted avg     0.9994    0.9994    0.9994     20000
+
+
+--- EfficientNetV2-S [ID | uncalibrated] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9993          7
+True_fake          5       9995
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9993 (9993/10000)
+  Class 1 (fake): 0.9995 (9995/10000)
+
+--- EfficientNetV2-S [ID | uncalibrated] Entropy Distribution Analysis ---
+Correct: n=19988, mean=0.0005, median=0.0000, std=0.0140
+Wrong:   n=12, mean=0.2820, median=0.2228, std=0.2603
+
+Highest correct peak: entropy=0.0000, height=205.4066
+Highest wrong peak:   entropy=0.0978, height=1.2622
+
+--- EfficientNetV2-S [ID | uncalibrated] Reliability Diagram (Numerical) ---
+Bin   Confidence      Accuracy        Gap             n_samples 
+-----------------------------------------------------------------
+1     0.9997          0.9994          0.0003          20000     
+
+Expected Calibration Error (ECE): 0.0003
+
+======================================================================
+EVALUATION: EfficientNetV2-S [ID | temperature]
+======================================================================
+
+--- Comprehensive Metrics ---
+  accuracy: 0.9994
+  auc: 1.0000
+  precision: 0.9993
+  recall: 0.9995
+  f1: 0.9994
+  pr_auc: 1.0000
+  ece: 0.0002
+  log_loss: 0.0026
+  brier: 0.0005
+  ece_equal_width: 0.0003
+
+--- Classification Report ---
+              precision    recall  f1-score   support
+
+        real     0.9995    0.9993    0.9994     10000
+        fake     0.9993    0.9995    0.9994     10000
+
+    accuracy                         0.9994     20000
+   macro avg     0.9994    0.9994    0.9994     20000
+weighted avg     0.9994    0.9994    0.9994     20000
+
+
+--- EfficientNetV2-S [ID | temperature] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9993          7
+True_fake          5       9995
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9993 (9993/10000)
+  Class 1 (fake): 0.9995 (9995/10000)
+
+--- EfficientNetV2-S [ID | temperature] Entropy Distribution Analysis ---
+Correct: n=19988, mean=0.0009, median=0.0000, std=0.0179
+Wrong:   n=12, mean=0.3456, median=0.3703, std=0.2639
+
+Highest correct peak: entropy=0.0000, height=159.8828
+Highest wrong peak:   entropy=0.5293, height=1.1028
+
+--- EfficientNetV2-S [ID | temperature] Reliability Diagram (Numerical) ---
+Bin   Confidence      Accuracy        Gap             n_samples 
+-----------------------------------------------------------------
+1     0.9959          0.9940          0.0019          2000      
+2     1.0000          1.0000          -0.0000         2000      
+3     1.0000          1.0000          -0.0000         2000      
+4     1.0000          1.0000          -0.0000         1997      
+5     1.0000          1.0000          -0.0000         1633      
+6     1.0000          1.0000          0.0000          10370     
+
+Expected Calibration Error (ECE): 0.0002
+
+======================================================================
+EVALUATION: EfficientNetV2-S [OOD | uncalibrated]
+======================================================================
+
+--- Comprehensive Metrics ---
+  accuracy: 0.4944
+  auc: 0.6310
+  precision: 0.4282
+  recall: 0.0334
+  f1: 0.0620
+  pr_auc: 0.5655
+  ece: 0.4975
+  log_loss: 7.1099
+  brier: 0.4993
+  ece_equal_width: 0.4975
+
+--- Classification Report ---
+              precision    recall  f1-score   support
+
+        real     0.4971    0.9554    0.6539     10000
+        fake     0.4282    0.0334    0.0620     10000
+
+    accuracy                         0.4944     20000
+   macro avg     0.4626    0.4944    0.3580     20000
+weighted avg     0.4626    0.4944    0.3580     20000
+
+
+--- EfficientNetV2-S [OOD | uncalibrated] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9554        446
+True_fake       9666        334
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9554 (9554/10000)
+  Class 1 (fake): 0.0334 (334/10000)
+
+--- EfficientNetV2-S [OOD | uncalibrated] Entropy Distribution Analysis ---
+Correct: n=9888, mean=0.0182, median=0.0000, std=0.0903
+Wrong:   n=10112, mean=0.0206, median=0.0000, std=0.0940
+
+Highest correct peak: entropy=0.0000, height=25.9367
+Highest wrong peak:   entropy=0.0000, height=24.6498
+
+--- EfficientNetV2-S [OOD | uncalibrated] Reliability Diagram (Numerical) ---
+Bin   Confidence      Accuracy        Gap             n_samples 
+-----------------------------------------------------------------
+1     0.9186          0.4430          0.4756          2000      
+2     1.0000          0.3637          0.6362          1952      
+3     1.0000          0.5167          0.4833          16048     
+
+Expected Calibration Error (ECE): 0.4975
+
+======================================================================
+EVALUATION: EfficientNetV2-S [OOD | temperature]
+======================================================================
+
+--- Comprehensive Metrics ---
+  accuracy: 0.4944
+  auc: 0.6311
+  precision: 0.4282
+  recall: 0.0334
+  f1: 0.0620
+  pr_auc: 0.5655
+  ece: 0.4941
+  log_loss: 6.6277
+  brier: 0.4964
+  ece_equal_width: 0.4941
+
+--- Classification Report ---
+              precision    recall  f1-score   support
+
+        real     0.4971    0.9554    0.6539     10000
+        fake     0.4282    0.0334    0.0620     10000
+
+    accuracy                         0.4944     20000
+   macro avg     0.4626    0.4944    0.3580     20000
+weighted avg     0.4626    0.4944    0.3580     20000
+
+
+--- EfficientNetV2-S [OOD | temperature] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9554        446
+True_fake       9666        334
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9554 (9554/10000)
+  Class 1 (fake): 0.0334 (334/10000)
+
+--- EfficientNetV2-S [OOD | temperature] Entropy Distribution Analysis ---
+Correct: n=9888, mean=0.0254, median=0.0000, std=0.1056
+Wrong:   n=10112, mean=0.0299, median=0.0000, std=0.1114
+
+Highest correct peak: entropy=0.0008, height=21.5579
+Highest wrong peak:   entropy=0.0008, height=20.0675
+
+--- EfficientNetV2-S [OOD | temperature] Reliability Diagram (Numerical) ---
+Bin   Confidence      Accuracy        Gap             n_samples 
+-----------------------------------------------------------------
+1     0.8853          0.4430          0.4423          2000      
+2     0.9993          0.3625          0.6368          2000      
+3     1.0000          0.3545          0.6455          2000      
+4     1.0000          0.3615          0.6385          2000      
+5     1.0000          0.4080          0.5920          2000      
+6     1.0000          0.4485          0.5515          2000      
+7     1.0000          0.5160          0.4840          1998      
+8     1.0000          0.6833          0.3167          6002      
+
+Expected Calibration Error (ECE): 0.4941
+
+======================================================================
+EVALUATION: Swin V2-Tiny [ID | uncalibrated]
+======================================================================
+
+--- Comprehensive Metrics ---
+  accuracy: 0.9978
+  auc: 1.0000
+  precision: 0.9956
+  recall: 1.0000
+  f1: 0.9978
+  pr_auc: 1.0000
+  ece: 0.0008
+  log_loss: 0.0067
+  brier: 0.0017
+  ece_equal_width: 0.0009
+
+--- Classification Report ---
+              precision    recall  f1-score   support
+
+        real     1.0000    0.9956    0.9978     10000
+        fake     0.9956    1.0000    0.9978     10000
+
+    accuracy                         0.9978     20000
+   macro avg     0.9978    0.9978    0.9978     20000
+weighted avg     0.9978    0.9978    0.9978     20000
+
+
+--- Swin V2-Tiny [ID | uncalibrated] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9956         44
+True_fake          0      10000
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9956 (9956/10000)
+  Class 1 (fake): 1.0000 (10000/10000)
+
+--- Swin V2-Tiny [ID | uncalibrated] Entropy Distribution Analysis ---
+Correct: n=19956, mean=0.0029, median=0.0000, std=0.0300
+Wrong:   n=44, mean=0.3850, median=0.3748, std=0.2530
+
+Highest correct peak: entropy=0.0000, height=92.7442
+Highest wrong peak:   entropy=0.6367, height=1.3963
+
+--- Swin V2-Tiny [ID | uncalibrated] Reliability Diagram (Numerical) ---
+Bin   Confidence      Accuracy        Gap             n_samples 
+-----------------------------------------------------------------
+1     0.9864          0.9780          0.0084          2000      
+2     1.0000          1.0000          -0.0000         1982      
+3     1.0000          1.0000          -0.0000         1994      
+4     1.0000          1.0000          -0.0000         1509      
+5     1.0000          1.0000          -0.0000         1398      
+6     1.0000          1.0000          -0.0000         1183      
+7     1.0000          1.0000          0.0000          9934      
+
+Expected Calibration Error (ECE): 0.0008
+
+======================================================================
+EVALUATION: Swin V2-Tiny [ID | temperature]
+======================================================================
+
+--- Comprehensive Metrics ---
+  accuracy: 0.9978
+  auc: 1.0000
+  precision: 0.9956
+  recall: 1.0000
+  f1: 0.9978
+  pr_auc: 1.0000
+  ece: 0.0007
+  log_loss: 0.0065
+  brier: 0.0017
+  ece_equal_width: 0.0007
+
+--- Classification Report ---
+              precision    recall  f1-score   support
+
+        real     1.0000    0.9956    0.9978     10000
+        fake     0.9956    1.0000    0.9978     10000
+
+    accuracy                         0.9978     20000
+   macro avg     0.9978    0.9978    0.9978     20000
+weighted avg     0.9978    0.9978    0.9978     20000
+
+
+--- Swin V2-Tiny [ID | temperature] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9956         44
+True_fake          0      10000
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9956 (9956/10000)
+  Class 1 (fake): 1.0000 (10000/10000)
+
+--- Swin V2-Tiny [ID | temperature] Entropy Distribution Analysis ---
+Correct: n=19956, mean=0.0034, median=0.0000, std=0.0317
+Wrong:   n=44, mean=0.3983, median=0.4001, std=0.2482
+
+Highest correct peak: entropy=0.0000, height=87.2839
+Highest wrong peak:   entropy=0.6391, height=1.4565
+
+--- Swin V2-Tiny [ID | temperature] Reliability Diagram (Numerical) ---
+Bin   Confidence      Accuracy        Gap             n_samples 
+-----------------------------------------------------------------
+1     0.9851          0.9780          0.0071          2000      
+2     1.0000          1.0000          -0.0000         2000      
+3     1.0000          1.0000          -0.0000         2000      
+4     1.0000          1.0000          -0.0000         2000      
+5     1.0000          1.0000          -0.0000         2000      
+6     1.0000          1.0000          -0.0000         2000      
+7     1.0000          1.0000          -0.0000         2000      
+8     1.0000          1.0000          -0.0000         2000      
+9     1.0000          1.0000          -0.0000         2000      
+10    1.0000          1.0000          -0.0000         2000      
+
+Expected Calibration Error (ECE): 0.0007
+
+======================================================================
+EVALUATION: Swin V2-Tiny [OOD | uncalibrated]
+======================================================================
+
+--- Comprehensive Metrics ---
+  accuracy: 0.5012
+  auc: 0.5560
+  precision: 0.5488
+  recall: 0.0135
+  f1: 0.0264
+  pr_auc: 0.5296
+  ece: 0.4918
+  log_loss: 5.8249
+  brier: 0.4936
+  ece_equal_width: 0.4918
+
+--- Classification Report ---
+              precision    recall  f1-score   support
+
+        real     0.5006    0.9889    0.6647     10000
+        fake     0.5488    0.0135    0.0264     10000
+
+    accuracy                         0.5012     20000
+   macro avg     0.5247    0.5012    0.3455     20000
+weighted avg     0.5247    0.5012    0.3455     20000
+
+
+--- Swin V2-Tiny [OOD | uncalibrated] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9889        111
+True_fake       9865        135
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9889 (9889/10000)
+  Class 1 (fake): 0.0135 (135/10000)
+
+--- Swin V2-Tiny [OOD | uncalibrated] Entropy Distribution Analysis ---
+Correct: n=10024, mean=0.0182, median=0.0000, std=0.0840
+Wrong:   n=9976, mean=0.0184, median=0.0001, std=0.0842
+
+Highest correct peak: entropy=0.0008, height=27.1023
+Highest wrong peak:   entropy=0.0008, height=26.9156
+
+--- Swin V2-Tiny [OOD | uncalibrated] Reliability Diagram (Numerical) ---
+Bin   Confidence      Accuracy        Gap             n_samples 
+-----------------------------------------------------------------
+1     0.9307          0.4950          0.4357          2000      
+2     0.9993          0.4745          0.5248          2000      
+3     0.9999          0.4685          0.5314          2000      
+4     1.0000          0.4356          0.5644          1988      
+5     1.0000          0.4564          0.5436          1985      
+6     1.0000          0.4599          0.5401          1857      
+7     1.0000          0.4799          0.5201          1863      
+8     1.0000          0.4801          0.5199          1579      
+9     1.0000          0.6070          0.3930          4728      
+
+Expected Calibration Error (ECE): 0.4918
+
+======================================================================
+EVALUATION: Swin V2-Tiny [OOD | temperature]
+======================================================================
+
+--- Comprehensive Metrics ---
+  accuracy: 0.5012
+  auc: 0.5560
+  precision: 0.5488
+  recall: 0.0135
+  f1: 0.0264
+  pr_auc: 0.5296
+  ece: 0.4912
+  log_loss: 5.5340
+  brier: 0.4931
+  ece_equal_width: 0.4912
+
+--- Classification Report ---
+              precision    recall  f1-score   support
+
+        real     0.5006    0.9889    0.6647     10000
+        fake     0.5488    0.0135    0.0264     10000
+
+    accuracy                         0.5012     20000
+   macro avg     0.5247    0.5012    0.3455     20000
+weighted avg     0.5247    0.5012    0.3455     20000
+
+
+--- Swin V2-Tiny [OOD | temperature] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9889        111
+True_fake       9865        135
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9889 (9889/10000)
+  Class 1 (fake): 0.0135 (135/10000)
+
+--- Swin V2-Tiny [OOD | temperature] Entropy Distribution Analysis ---
+Correct: n=10024, mean=0.0199, median=0.0001, std=0.0869
+Wrong:   n=9976, mean=0.0201, median=0.0001, std=0.0870
+
+Highest correct peak: entropy=0.0008, height=25.8472
+Highest wrong peak:   entropy=0.0008, height=25.6553
+
+--- Swin V2-Tiny [OOD | temperature] Reliability Diagram (Numerical) ---
+Bin   Confidence      Accuracy        Gap             n_samples 
+-----------------------------------------------------------------
+1     0.9253          0.4950          0.4303          2000      
+2     0.9990          0.4745          0.5245          2000      
+3     0.9999          0.4685          0.5314          2000      
+4     1.0000          0.4365          0.5635          2000      
+5     1.0000          0.4565          0.5435          2000      
+6     1.0000          0.4605          0.5395          2000      
+7     1.0000          0.4760          0.5240          2000      
+8     1.0000          0.4905          0.5095          2000      
+9     1.0000          0.5510          0.4490          2000      
+10    1.0000          0.7030          0.2970          2000      
+
+Expected Calibration Error (ECE): 0.4912
+
+======================================================================
+EVALUATION: MaxViT-Tiny [ID | uncalibrated]
+======================================================================
+
+--- Comprehensive Metrics ---
+  accuracy: 0.9993
+  auc: 1.0000
+  precision: 0.9989
+  recall: 0.9998
+  f1: 0.9994
+  pr_auc: 1.0000
+  ece: 0.0001
+  log_loss: 0.0020
+  brier: 0.0005
+  ece_equal_width: 0.0003
+
+--- Classification Report ---
+              precision    recall  f1-score   support
+
+        real     0.9998    0.9989    0.9993     10000
+        fake     0.9989    0.9998    0.9994     10000
+
+    accuracy                         0.9993     20000
+   macro avg     0.9994    0.9993    0.9993     20000
+weighted avg     0.9994    0.9993    0.9993     20000
+
+
+--- MaxViT-Tiny [ID | uncalibrated] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9989         11
+True_fake          2       9998
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9989 (9989/10000)
+  Class 1 (fake): 0.9998 (9998/10000)
+
+--- MaxViT-Tiny [ID | uncalibrated] Entropy Distribution Analysis ---
+Correct: n=19987, mean=0.0028, median=0.0005, std=0.0221
+Wrong:   n=13, mean=0.4428, median=0.4929, std=0.1961
+
+Highest correct peak: entropy=0.0008, height=121.0646
+Highest wrong peak:   entropy=0.5557, height=1.6129
+
+--- MaxViT-Tiny [ID | uncalibrated] Reliability Diagram (Numerical) ---
+Bin   Confidence      Accuracy        Gap             n_samples 
+-----------------------------------------------------------------
+1     0.9926          0.9935          -0.0009         2000      
+2     0.9998          1.0000          -0.0002         2000      
+3     0.9999          1.0000          -0.0001         1996      
+4     0.9999          1.0000          -0.0001         1996      
+5     1.0000          1.0000          -0.0000         2008      
+6     1.0000          1.0000          -0.0000         1967      
+7     1.0000          1.0000          -0.0000         2004      
+8     1.0000          1.0000          -0.0000         2023      
+9     1.0000          1.0000          -0.0000         1965      
+10    1.0000          1.0000          -0.0000         2041      
+
+Expected Calibration Error (ECE): 0.0001
+
+======================================================================
+EVALUATION: MaxViT-Tiny [ID | temperature]
+======================================================================
+
+--- Comprehensive Metrics ---
+  accuracy: 0.9993
+  auc: 1.0000
+  precision: 0.9989
+  recall: 0.9998
+  f1: 0.9994
+  pr_auc: 1.0000
+  ece: 0.0002
+  log_loss: 0.0019
+  brier: 0.0005
+  ece_equal_width: 0.0002
+
+--- Classification Report ---
+              precision    recall  f1-score   support
+
+        real     0.9998    0.9989    0.9993     10000
+        fake     0.9989    0.9998    0.9994     10000
+
+    accuracy                         0.9993     20000
+   macro avg     0.9994    0.9993    0.9993     20000
+weighted avg     0.9994    0.9993    0.9993     20000
+
+
+--- MaxViT-Tiny [ID | temperature] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9989         11
+True_fake          2       9998
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9989 (9989/10000)
+  Class 1 (fake): 0.9998 (9998/10000)
+
+--- MaxViT-Tiny [ID | temperature] Entropy Distribution Analysis ---
+Correct: n=19987, mean=0.0013, median=0.0000, std=0.0172
+Wrong:   n=13, mean=0.3807, median=0.4097, std=0.2181
+
+Highest correct peak: entropy=0.0000, height=162.7119
+Highest wrong peak:   entropy=0.3215, height=1.2855
+
+--- MaxViT-Tiny [ID | temperature] Reliability Diagram (Numerical) ---
+Bin   Confidence      Accuracy        Gap             n_samples 
+-----------------------------------------------------------------
+1     0.9954          0.9935          0.0019          2000      
+2     1.0000          1.0000          -0.0000         2000      
+3     1.0000          1.0000          -0.0000         2000      
+4     1.0000          1.0000          -0.0000         2000      
+5     1.0000          1.0000          -0.0000         2000      
+6     1.0000          1.0000          -0.0000         2000      
+7     1.0000          1.0000          -0.0000         2000      
+8     1.0000          1.0000          -0.0000         2000      
+9     1.0000          1.0000          -0.0000         2000      
+10    1.0000          1.0000          -0.0000         2000      
+
+Expected Calibration Error (ECE): 0.0002
+
+======================================================================
+EVALUATION: MaxViT-Tiny [OOD | uncalibrated]
+======================================================================
+
+--- Comprehensive Metrics ---
+  accuracy: 0.4988
+  auc: 0.5681
+  precision: 0.3776
+  recall: 0.0037
+  f1: 0.0073
+  pr_auc: 0.5210
+  ece: 0.4934
+  log_loss: 4.1565
+  brier: 0.4962
+  ece_equal_width: 0.4935
+
+--- Classification Report ---
+              precision    recall  f1-score   support
+
+        real     0.4994    0.9939    0.6648     10000
+        fake     0.3776    0.0037    0.0073     10000
+
+    accuracy                         0.4988     20000
+   macro avg     0.4385    0.4988    0.3360     20000
+weighted avg     0.4385    0.4988    0.3360     20000
+
+
+--- MaxViT-Tiny [OOD | uncalibrated] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9939         61
+True_fake       9963         37
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9939 (9939/10000)
+  Class 1 (fake): 0.0037 (37/10000)
+
+--- MaxViT-Tiny [OOD | uncalibrated] Entropy Distribution Analysis ---
+Correct: n=9976, mean=0.0262, median=0.0009, std=0.0908
+Wrong:   n=10024, mean=0.0209, median=0.0015, std=0.0763
+
+Highest correct peak: entropy=0.0024, height=23.2645
+Highest wrong peak:   entropy=0.0024, height=27.5040
+
+--- MaxViT-Tiny [OOD | uncalibrated] Reliability Diagram (Numerical) ---
+Bin   Confidence      Accuracy        Gap             n_samples 
+-----------------------------------------------------------------
+1     0.9269          0.5325          0.3944          2000      
+2     0.9970          0.4535          0.5435          2000      
+3     0.9992          0.4140          0.5852          2000      
+4     0.9997          0.3948          0.6049          1996      
+5     0.9998          0.4136          0.5863          2002      
+6     0.9999          0.4510          0.5489          2002      
+7     0.9999          0.4885          0.5115          1996      
+8     1.0000          0.5397          0.4603          1979      
+9     1.0000          0.5975          0.4025          2010      
+10    1.0000          0.7012          0.2987          2015      
+
+Expected Calibration Error (ECE): 0.4934
+
+======================================================================
+EVALUATION: MaxViT-Tiny [OOD | temperature]
+======================================================================
+
+--- Comprehensive Metrics ---
+  accuracy: 0.4988
+  auc: 0.5681
+  precision: 0.3776
+  recall: 0.0037
+  f1: 0.0073
+  pr_auc: 0.5210
+  ece: 0.4959
+  log_loss: 5.2446
+  brier: 0.4979
+  ece_equal_width: 0.4959
+
+--- Classification Report ---
+              precision    recall  f1-score   support
+
+        real     0.4994    0.9939    0.6648     10000
+        fake     0.3776    0.0037    0.0073     10000
+
+    accuracy                         0.4988     20000
+   macro avg     0.4385    0.4988    0.3360     20000
+weighted avg     0.4385    0.4988    0.3360     20000
+
+
+--- MaxViT-Tiny [OOD | temperature] Confusion Matrix (Table) ---
+           Pred_real  Pred_fake
+True_real       9939         61
+True_fake       9963         37
+
+--- Per-Class Recall ---
+  Class 0 (real): 0.9939 (9939/10000)
+  Class 1 (fake): 0.0037 (37/10000)
+
+--- MaxViT-Tiny [OOD | temperature] Entropy Distribution Analysis ---
+Correct: n=9976, mean=0.0175, median=0.0001, std=0.0774
+Wrong:   n=10024, mean=0.0129, median=0.0002, std=0.0651
+
+Highest correct peak: entropy=0.0008, height=29.0653
+Highest wrong peak:   entropy=0.0008, height=34.8832
+
+--- MaxViT-Tiny [OOD | temperature] Reliability Diagram (Numerical) ---
+Bin   Confidence      Accuracy        Gap             n_samples 
+-----------------------------------------------------------------
+1     0.9478          0.5325          0.4153          2000      
+2     0.9993          0.4535          0.5458          2000      
+3     0.9999          0.4140          0.5859          2000      
+4     1.0000          0.3945          0.6055          2000      
+5     1.0000          0.4145          0.5855          2000      
+6     1.0000          0.4505          0.5495          2000      
+7     1.0000          0.4885          0.5115          2000      
+8     1.0000          0.5410          0.4590          2000      
+9     1.0000          0.5965          0.4035          2000      
+10    1.0000          0.7025          0.2975          2000      
+
+Expected Calibration Error (ECE): 0.4959

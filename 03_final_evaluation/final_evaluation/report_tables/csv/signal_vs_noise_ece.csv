@@ -1,0 +1,49 @@
+model,test_set,calibrator,mean_change_ece,baseline_seed_spread,verdict
+ConvNeXt V2-Tiny,ID,temperature,-0.00014,0.00044,within noise
+ConvNeXt V2-Tiny,ID,platt,-0.00012,0.00044,within noise
+ConvNeXt V2-Tiny,ID,beta,-0.00016,0.00044,within noise
+ConvNeXt V2-Tiny,ID,isotonic,-6e-05,0.00044,within noise
+ConvNeXt V2-Tiny,ID,histogram,0.00011,0.00044,within noise
+ConvNeXt V2-Tiny,ID,bbq,0.0,0.00044,within noise
+ConvNeXt V2-Tiny,OOD,temperature,0.00301,0.01095,within noise
+ConvNeXt V2-Tiny,OOD,platt,0.00425,0.01095,within noise
+ConvNeXt V2-Tiny,OOD,beta,0.00428,0.01095,within noise
+ConvNeXt V2-Tiny,OOD,isotonic,0.00534,0.01095,within noise
+ConvNeXt V2-Tiny,OOD,histogram,0.00643,0.01095,within noise
+ConvNeXt V2-Tiny,OOD,bbq,0.00652,0.01095,within noise
+EfficientNetV2-S,ID,temperature,-0.00033,0.00065,within noise
+EfficientNetV2-S,ID,platt,-0.00028,0.00065,within noise
+EfficientNetV2-S,ID,beta,-0.00023,0.00065,within noise
+EfficientNetV2-S,ID,isotonic,-0.00016,0.00065,within noise
+EfficientNetV2-S,ID,histogram,-2e-05,0.00065,within noise
+EfficientNetV2-S,ID,bbq,-6e-05,0.00065,within noise
+EfficientNetV2-S,OOD,temperature,-0.00425,0.00485,within noise
+EfficientNetV2-S,OOD,platt,-0.00384,0.00485,within noise
+EfficientNetV2-S,OOD,beta,-0.00281,0.00485,within noise
+EfficientNetV2-S,OOD,isotonic,-0.00221,0.00485,within noise
+EfficientNetV2-S,OOD,histogram,0.00122,0.00485,within noise
+EfficientNetV2-S,OOD,bbq,0.00337,0.00485,within noise
+Swin V2-Tiny,ID,temperature,-3e-05,0.00033,within noise
+Swin V2-Tiny,ID,platt,-0.00011,0.00033,within noise
+Swin V2-Tiny,ID,beta,-0.00011,0.00033,within noise
+Swin V2-Tiny,ID,isotonic,-0.0001,0.00033,within noise
+Swin V2-Tiny,ID,histogram,0.00027,0.00033,within noise
+Swin V2-Tiny,ID,bbq,5e-05,0.00033,within noise
+Swin V2-Tiny,OOD,temperature,9e-05,0.00184,within noise
+Swin V2-Tiny,OOD,platt,0.00035,0.00184,within noise
+Swin V2-Tiny,OOD,beta,0.00075,0.00184,within noise
+Swin V2-Tiny,OOD,isotonic,0.00174,0.00184,within noise
+Swin V2-Tiny,OOD,histogram,0.00276,0.00184,exceeds spread
+Swin V2-Tiny,OOD,bbq,0.00347,0.00184,exceeds spread
+MaxViT-Tiny,ID,temperature,-3e-05,0.00012,within noise
+MaxViT-Tiny,ID,platt,-5e-05,0.00012,within noise
+MaxViT-Tiny,ID,beta,-4e-05,0.00012,within noise
+MaxViT-Tiny,ID,isotonic,4e-05,0.00012,within noise
+MaxViT-Tiny,ID,histogram,0.00018,0.00012,exceeds spread
+MaxViT-Tiny,ID,bbq,6e-05,0.00012,within noise
+MaxViT-Tiny,OOD,temperature,0.00203,0.00678,within noise
+MaxViT-Tiny,OOD,platt,0.00453,0.00678,within noise
+MaxViT-Tiny,OOD,beta,0.00479,0.00678,within noise
+MaxViT-Tiny,OOD,isotonic,0.00509,0.00678,within noise
+MaxViT-Tiny,OOD,histogram,0.00614,0.00678,within noise
+MaxViT-Tiny,OOD,bbq,0.0057,0.00678,within noise
