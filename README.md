@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21205432.svg)](https://doi.org/10.5281/zenodo.21205432)
-[![Status](https://img.shields.io/badge/status-in%20preparation-orange.svg)](#)
+[![Status](https://img.shields.io/badge/status-Accepted%20DABCon%202026%20(IEEE)-brightgreen.svg)](#)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.10-EE4C2C.svg?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![timm](https://img.shields.io/badge/timm-1.0.27-1868F2.svg)](https://github.com/huggingface/pytorch-image-models)
@@ -12,7 +12,7 @@ This repository provides the complete experimental codebase, cached model predic
 
 **Author:** Hrushikesh Sanap (independent researcher), Chhatrapati Sambhajinagar, India.
 
-**Status:** in preparation. This is a working research repository for a manuscript in preparation for submission to a peer-reviewed venue. It has not been peer-reviewed and should not be described as published. A preprint is archived on Zenodo at [10.5281/zenodo.21205432](https://doi.org/10.5281/zenodo.21205432).
+**Status:** accepted. This paper has been accepted at DABCon 2026, an IEEE conference, following peer review, with the proceedings forthcoming on IEEE Xplore. It should not be described as published until the Xplore version is live. A preprint is archived on Zenodo at [10.5281/zenodo.21205432](https://doi.org/10.5281/zenodo.21205432).
 
 > This is research code released for transparency and reproducibility. It uses public benchmark data and is not a deployable detector. None of the results should be read as a claim of operational deepfake-detection performance, and the OOD findings in particular are a caution against exactly that reading.
 
@@ -190,18 +190,17 @@ The fine-tuned weights (four architectures across five seeds, twenty checkpoints
 
 ## Citation
 
-If you use this code or these findings, please cite the work. The citation will be updated on acceptance.
+If you use this code or these findings, please cite the work. The citation will be updated when the IEEE Xplore proceedings are live.
 
 ```bibtex
 @misc{sanap2026calibrationgeneratorshift,
   author       = {Sanap, Hrushikesh},
-  title        = {Calibration Under Generator Shift: Post-hoc Calibration of
-                  Synthetic-Face Detectors from GAN to Diffusion Faces},
+  title        = {Confident and Wrong: Post-Hoc Calibration Failure in Deepfake Detectors Under Generator Shift},
   year         = {2026},
   howpublished = {Zenodo preprint and GitHub codebase},
   doi          = {10.5281/zenodo.21205432},
   url          = {https://github.com/HrushiSanap/140k_deepfake_study},
-  note         = {Manuscript in preparation}
+  note         = {Accepted at DABCon 2026 (IEEE); IEEE Xplore proceedings forthcoming}
 }
 ```
 
